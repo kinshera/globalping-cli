@@ -3,7 +3,7 @@ module github.com/jsdelivr/globalping-cli
 go 1.23
 
 require (
-	github.com/andybalholm/brotli v1.1.1
+	github.com/andybalholm/brotli v1.2.7
 	github.com/icza/backscanner v0.0.0-20241124160932-dff01ac50250
 	github.com/mattn/go-runewidth v0.0.16
 	github.com/pkg/errors v0.9.1
